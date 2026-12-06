@@ -1,0 +1,14 @@
+[package]
+name = "blockbatch"
+version = "0.1.0"
+edition = "2021"
+description = "A restartable Bitcoin block indexer, built like a banking batch job"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+bitcoincore-rpc = "0.19"
+clap = { version = "4", features = ["derive", "env"] }
+postgres = "0.19"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
